@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)), criado em **25/12/2026**.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães** ([@BrunoxDev](https://github.com/BrunoxDev)).
 > Skill: **ESP32 / C++ (IoT)** · Nível: **Intermediário/Avançado**
 
 ## O que é
@@ -14,10 +14,14 @@ ESP32 lê temperatura e umidade de um sensor DHT22 e publica uma página web na 
 2. Preencha `SSID`/`SENHA` em `estacao.ino`.
 3. Envie para o ESP32 e abra o IP mostrado no monitor serial.
 
-## O que este projeto demonstra
-- Wi-Fi e servidor HTTP no ESP32
-- Leitura de sensor DHT22
-- Geração de HTML embarcado
 
 ## Autor
-Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor Front-end, Back-end e Mobile, Guarulhos/SP.
+Eu, Bruno Henrique da Silva Magalhães — professor de Robótica Educacional e desenvolvedor, de Guarulhos/SP.
+
+## Habilidades desenvolvidas
+
+Neste projeto, desenvolvi e pratiquei:
+
+- Sensor DHT22 (temperatura e umidade)
+- Servidor web embarcado no ESP32
+- Alertas por limiar e exibição de dados
